@@ -16,4 +16,4 @@ path = "src/main.rs"
 
 [dependencies]
 clap = { version = "4.0", features = ["derive"] }
-walkdir = "2.3"
+walkdir = "3.1"
